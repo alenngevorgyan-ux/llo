@@ -1,0 +1,6 @@
+{
+  "name": "Couverts — Host Stand & Waitlist",
+  "description": "Restaurant host-stand floor map and walk-in waitlist board with interactive dining room table placement, live seating timers, and party-size queue management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

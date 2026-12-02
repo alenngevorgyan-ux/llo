@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#1C1B19"/>
+  <!-- Architectural dining table top-down emblem -->
+  <rect x="164" y="164" width="184" height="184" rx="44" stroke="#F4F3EF" stroke-width="22"/>
+  <circle cx="256" cy="256" r="26" fill="#C9A25B"/>
+  <!-- Four architectural chair arcs -->
+  <rect x="212" y="102" width="88" height="22" rx="11" fill="#F4F3EF"/>
+  <rect x="212" y="388" width="88" height="22" rx="11" fill="#F4F3EF"/>
+  <rect x="102" y="212" width="22" height="88" rx="11" fill="#F4F3EF"/>
+  <rect x="388" y="212" width="22" height="88" rx="11" fill="#F4F3EF"/>
+</svg>

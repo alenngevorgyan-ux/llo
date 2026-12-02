@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, ui-serif, serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #f4f3ef;
+    color: #181715;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Architectural mineral-paper pinpoint matrix for open dining floor */
+.floor-architectural-canvas {
+  background-color: #faf9f6;
+  background-image: radial-gradient(rgba(110, 104, 94, 0.24) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Subtle diagonal architectural hatch for tables currently clearing */
+.table-clearing-hatch {
+  background-color: #fbf3e4;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    transparent,
+    transparent 6px,
+    rgba(180, 105, 20, 0.08) 6px,
+    rgba(180, 105, 20, 0.08) 12px
+  );
+}
+
+/* Safe area bottom padding for standalone iOS / Android PWA mode */
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
